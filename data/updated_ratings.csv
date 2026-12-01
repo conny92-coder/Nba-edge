@@ -6,8 +6,8 @@ CHA,Charlotte Hornets,-2.17,-3.26,-5.43,15
 CHI,Chicago Bulls,-6.50,3.058,-3.442,13
 CLE,Cleveland Cavaliers,1.66,-1.129,0.531,16
 DAL,Dallas Mavericks,-4.05,2.353,-1.697,13
-DEN,Denver Nuggets,2.73,-0.493,2.237,12
-DET,Detroit Pistons,8.37,-1.397,6.973,12
+DEN,Denver Nuggets,2.73,-1.393,1.337,14
+DET,Detroit Pistons,8.37,-2.006,6.364,14
 GSW,Golden State Warriors,-3.54,0.0,-3.54,0
 HOU,Houston Rockets,6.67,1.55,8.22,15
 IND,Indiana Pacers,-7.15,0.47,-6.68,16
@@ -16,16 +16,16 @@ LAL,Los Angeles Lakers,1.45,2.792,4.242,14
 MEM,Memphis Grizzlies,-3.76,4.516,0.756,14
 MIA,Miami Heat,0.59,2.453,3.043,15
 MIL,Milwaukee Bucks,-10.69,2.951,-7.739,19
-MIN,Minnesota Timberwolves,7.39,1.456,8.846,14
+MIN,Minnesota Timberwolves,7.39,1.566,8.956,15
 NOP,New Orleans Pelicans,-4.16,0.0,-4.16,0
 NYK,New York Knicks,4.21,0.0,4.21,0
 OKC,Oklahoma City Thunder,10.41,-6.339,4.071,17
-ORL,Orlando Magic,-1.57,-1.273,-2.843,11
+ORL,Orlando Magic,-1.57,-0.332,-1.902,12
 PHI,Philadelphia 76ers,4.19,-2.924,1.266,19
 PHX,Phoenix Suns,-0.99,1.735,0.745,12
 POR,Portland Trail Blazers,3.85,2.273,6.123,13
-SAC,Sacramento Kings,-9.25,0.291,-8.959,12
+SAC,Sacramento Kings,-9.25,0.181,-9.069,13
 SAS,San Antonio Spurs,6.10,0.0,6.1,0
-TOR,Toronto Raptors,5.11,-3.234,1.876,13
+TOR,Toronto Raptors,5.11,-2.666,2.444,14
 UTA,Utah Jazz,-8.67,0.0,-8.67,0
 WAS,Washington Wizards,-7.13,0.0,-7.13,0
