@@ -1,16 +1,16 @@
 Code,Team,Baseline Net,Result Adjustment,Updated Net,Recorded Games
-ATL,Atlanta Hawks,5.55,-3.47,2.08,20
+ATL,Atlanta Hawks,5.55,-3.056,2.494,21
 BOS,Boston Celtics,5.10,2.596,7.696,20
 BKN,Brooklyn Nets,-6.96,1.299,-5.661,22
 CHA,Charlotte Hornets,-2.17,-0.7,-2.87,19
 CHI,Chicago Bulls,-6.50,2.778,-3.722,18
 CLE,Cleveland Cavaliers,1.66,-2.711,-1.051,21
-DAL,Dallas Mavericks,-4.05,2.716,-1.334,18
-DEN,Denver Nuggets,2.73,-1.372,1.358,17
+DAL,Dallas Mavericks,-4.05,2.667,-1.383,19
+DEN,Denver Nuggets,2.73,-1.786,0.944,18
 DET,Detroit Pistons,8.37,-4.814,3.556,20
 GSW,Golden State Warriors,-3.54,0.0,-3.54,0
 HOU,Houston Rockets,6.67,0.397,7.067,21
-IND,Indiana Pacers,-7.15,5.012,-2.138,20
+IND,Indiana Pacers,-7.15,4.732,-2.418,21
 LAC,LA Clippers,-0.16,-2.901,-3.061,17
 LAL,Los Angeles Lakers,1.45,3.476,4.926,17
 MEM,Memphis Grizzlies,-3.76,6.739,2.979,19
@@ -21,9 +21,9 @@ NOP,New Orleans Pelicans,-4.16,0.0,-4.16,0
 NYK,New York Knicks,4.21,0.0,4.21,0
 OKC,Oklahoma City Thunder,10.41,-6.916,3.494,23
 ORL,Orlando Magic,-1.57,1.559,-0.011,18
-PHI,Philadelphia 76ers,4.19,-5.493,-1.303,25
+PHI,Philadelphia 76ers,4.19,-5.444,-1.254,26
 PHX,Phoenix Suns,-0.99,1.801,0.811,19
-POR,Portland Trail Blazers,3.85,-1.594,2.256,18
+POR,Portland Trail Blazers,3.85,-1.314,2.536,19
 SAC,Sacramento Kings,-9.25,1.012,-8.238,17
 SAS,San Antonio Spurs,6.10,0.0,6.1,0
 TOR,Toronto Raptors,5.11,-3.53,1.58,19
