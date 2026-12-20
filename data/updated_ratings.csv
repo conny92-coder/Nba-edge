@@ -1,18 +1,18 @@
 Code,Team,Baseline Net,Result Adjustment,Updated Net,Recorded Games
-ATL,Atlanta Hawks,5.55,-3.056,2.494,21
+ATL,Atlanta Hawks,5.55,-2.88,2.67,22
 BOS,Boston Celtics,5.10,2.596,7.696,20
 BKN,Brooklyn Nets,-6.96,1.282,-5.678,23
-CHA,Charlotte Hornets,-2.17,0.118,-2.052,20
-CHI,Chicago Bulls,-6.50,2.778,-3.722,18
+CHA,Charlotte Hornets,-2.17,-0.303,-2.473,21
+CHI,Chicago Bulls,-6.50,1.945,-4.555,19
 CLE,Cleveland Cavaliers,1.66,-2.83,-1.17,22
-DAL,Dallas Mavericks,-4.05,2.667,-1.383,19
-DEN,Denver Nuggets,2.73,-1.786,0.944,18
+DAL,Dallas Mavericks,-4.05,3.501,-0.549,20
+DEN,Denver Nuggets,2.73,-2.039,0.691,19
 DET,Detroit Pistons,8.37,-4.694,3.676,21
 GSW,Golden State Warriors,-3.54,0.0,-3.54,0
 HOU,Houston Rockets,6.67,1.642,8.312,22
 IND,Indiana Pacers,-7.15,4.732,-2.418,21
 LAC,LA Clippers,-0.16,-3.049,-3.209,18
-LAL,Los Angeles Lakers,1.45,4.445,5.895,18
+LAL,Los Angeles Lakers,1.45,4.697,6.147,19
 MEM,Memphis Grizzlies,-3.76,5.494,1.734,20
 MIA,Miami Heat,0.59,2.526,3.116,21
 MIL,Milwaukee Bucks,-10.69,1.909,-8.781,24
@@ -20,10 +20,10 @@ MIN,Minnesota Timberwolves,7.39,-1.058,6.332,22
 NOP,New Orleans Pelicans,-4.16,0.0,-4.16,0
 NYK,New York Knicks,4.21,0.0,4.21,0
 OKC,Oklahoma City Thunder,10.41,-7.734,2.676,24
-ORL,Orlando Magic,-1.57,1.577,0.007,19
+ORL,Orlando Magic,-1.57,1.401,-0.169,20
 PHI,Philadelphia 76ers,4.19,-5.444,-1.254,26
 PHX,Phoenix Suns,-0.99,1.717,0.727,20
-POR,Portland Trail Blazers,3.85,-1.314,2.536,19
+POR,Portland Trail Blazers,3.85,-0.893,2.957,20
 SAC,Sacramento Kings,-9.25,1.012,-8.238,17
 SAS,San Antonio Spurs,6.10,0.0,6.1,0
 TOR,Toronto Raptors,5.11,-3.53,1.58,19
