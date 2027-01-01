@@ -1,7 +1,7 @@
 Code,Team,Baseline Net,Result Adjustment,Updated Net,Recorded Games
 ATL,Atlanta Hawks,5.55,-2.919,2.631,27
 BOS,Boston Celtics,5.10,3.837,8.937,25
-BKN,Brooklyn Nets,-6.96,2.18,-4.78,25
+BKN,Brooklyn Nets,-6.96,3.192,-3.768,26
 CHA,Charlotte Hornets,-2.17,3.257,1.087,26
 CHI,Chicago Bulls,-6.50,3.231,-3.269,24
 CLE,Cleveland Cavaliers,1.66,-2.655,-0.995,24
@@ -14,17 +14,17 @@ IND,Indiana Pacers,-7.15,4.539,-2.611,27
 LAC,LA Clippers,-0.16,-5.639,-5.799,24
 LAL,Los Angeles Lakers,1.45,3.244,4.694,24
 MEM,Memphis Grizzlies,-3.76,6.477,2.717,24
-MIA,Miami Heat,0.59,-1.37,-0.78,27
+MIA,Miami Heat,0.59,-1.264,-0.674,28
 MIL,Milwaukee Bucks,-10.69,1.626,-9.064,28
 MIN,Minnesota Timberwolves,7.39,-2.515,4.875,27
 NOP,New Orleans Pelicans,-4.16,0.0,-4.16,0
 NYK,New York Knicks,4.21,0.0,4.21,0
-OKC,Oklahoma City Thunder,10.41,-6.066,4.344,29
+OKC,Oklahoma City Thunder,10.41,-6.172,4.238,30
 ORL,Orlando Magic,-1.57,2.643,1.073,26
 PHI,Philadelphia 76ers,4.19,-4.602,-0.412,32
 PHX,Phoenix Suns,-0.99,1.522,0.532,25
 POR,Portland Trail Blazers,3.85,-1.734,2.116,24
-SAC,Sacramento Kings,-9.25,-1.281,-10.531,21
+SAC,Sacramento Kings,-9.25,-2.294,-11.544,22
 SAS,San Antonio Spurs,6.10,0.0,6.1,0
 TOR,Toronto Raptors,5.11,-4.878,0.232,22
 UTA,Utah Jazz,-8.67,0.0,-8.67,0
